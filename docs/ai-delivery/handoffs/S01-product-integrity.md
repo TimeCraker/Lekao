@@ -42,4 +42,4 @@ observed_handoff_revision: 5
 - stop_condition: Implementer 只按 S01 Tasks 顺序实施，不得越界到 S02/S03/S04 范围
 - last_transition: 2026-10-03 READY -> SEALED：T-007 签字登记 + AC-002/AC-004 E2E 解禁通过
   （e2e 10/10，隔离嵌入式库 + 真实登录，commit d5d7642）
-- artifacts: `../prompts/S01-product-integrity-implementer-01.implementation.md`
+- artifacts: `../archive/prompts/S01-product-integrity-implementer-01.implementation.md`

@@ -12,25 +12,25 @@ observed_handoff_revision: N/A
 
 # LeKao 规格驱动交付索引
 
-本目录是截至 2026-10-02、基于 `4a5780e92215fbe01db87b5e1827465135253efa` 重绑的非安全权威规划包（含 S04「无 Office 交付」阶段）。现有 `docs/BRD.md`、`docs/PRD.md` 和 `docs/ARCHITECTURE.md` 仅作历史背景；发生冲突时，本目录中的新版 PRD、当前 Stage Spec 及专项内容/设计/UX 规格优先，代码、Schema 与 API 事实仍需在实施起点重新验证。
+本目录是截至 2026-10-02、基于 `4a5780e92215fbe01db87b5e1827465135253efa` 重绑的非安全权威规划包（含 S04「无 Office 交付」阶段）。早期 `docs/archive/legacy/` 中的 `BRD.md`、`PRD.md` 和 `ARCHITECTURE.md` 仅作历史背景；发生冲突时，本目录中的新版 PRD、当前 Stage Spec 及专项内容/设计/UX 规格优先，代码、Schema 与 API 事实仍需在实施起点重新验证。
 
 ## 先读顺序
 
-1. [2026-08-01 复核报告](./audits/2026-08-01-project-audit-v2.md)（[初始审计](./audits/2026-07-31-project-audit.md)）
+1. [2026-08-01 复核报告](./archive/audits/2026-08-01-project-audit-v2.md)（[初始审计](./archive/audits/2026-07-31-project-audit.md)）
 2. [升级 PRD](./prd/lekao-foundation-v3.prd.md)
 3. [路线图](./roadmap/lekao-foundation-v3.roadmap.md)
 4. [设计系统规格](./design/editorial-intelligence-system.md) → [路由体验矩阵](./ux/route-experience-matrix.md)
 5. [需求追踪矩阵](./traceability/requirements-matrix.md)
-6. 当前 Stage 的 Spec → Tasks → Implementation Prompt → Current Handoff
+6. 当前 Stage 的 Spec → Handoff（已封板/取消阶段的 `audits/`、`prompts/`、`tasks/` 已归档于 `archive/`，默认无需读取）
 
 ## 阶段包
 
-| Stage | 目标                   | Spec                                              | Tasks                                              | Prompt                                                                        | Handoff                                           |
-| ----- | ---------------------- | ------------------------------------------------- | -------------------------------------------------- | ----------------------------------------------------------------------------- | ------------------------------------------------- |
-| S01   | 产品真实性与发布完整性 | [Spec](./stages/S01-product-integrity.spec.md)    | [Tasks](./tasks/S01-product-integrity.tasks.md)    | [Prompt](./prompts/S01-product-integrity-implementer-01.implementation.md)    | [Handoff](./handoffs/S01-product-integrity.md)    |
-| S02   | 工程与跨端平台基础     | [Spec](./stages/S02-platform-foundation.spec.md)  | [Tasks](./tasks/S02-platform-foundation.tasks.md)  | [Prompt](./prompts/S02-platform-foundation-implementer-01.implementation.md)  | [Handoff](./handoffs/S02-platform-foundation.md)  |
-| S03   | 品牌与高级体验系统     | [Spec](./stages/S03-advanced-experience.spec.md)  | [Tasks](./tasks/S03-advanced-experience.tasks.md)  | [Prompt](./prompts/S03-advanced-experience-implementer-01.implementation.md)  | [Handoff](./handoffs/S03-advanced-experience.md)  |
-| S04   | 无 Office 交付         | [Spec](./stages/S04-office-free-delivery.spec.md) | [Tasks](./tasks/S04-office-free-delivery.tasks.md) | [Prompt](./prompts/S04-office-free-delivery-implementer-01.implementation.md) | [Handoff](./handoffs/S04-office-free-delivery.md) |
+| Stage | 目标                   | Spec                                              | Tasks（已归档）                                            | Prompt（已归档）                                                                      | Handoff                                           |
+| ----- | ---------------------- | ------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------- |
+| S01   | 产品真实性与发布完整性 | [Spec](./stages/S01-product-integrity.spec.md)    | [Tasks](./archive/tasks/S01-product-integrity.tasks.md)    | [Prompt](./archive/prompts/S01-product-integrity-implementer-01.implementation.md)    | [Handoff](./handoffs/S01-product-integrity.md)    |
+| S02   | 工程与跨端平台基础     | [Spec](./stages/S02-platform-foundation.spec.md)  | [Tasks](./archive/tasks/S02-platform-foundation.tasks.md)  | [Prompt](./archive/prompts/S02-platform-foundation-implementer-01.implementation.md)  | [Handoff](./handoffs/S02-platform-foundation.md)  |
+| S03   | 品牌与高级体验系统     | [Spec](./stages/S03-advanced-experience.spec.md)  | [Tasks](./archive/tasks/S03-advanced-experience.tasks.md)  | [Prompt](./archive/prompts/S03-advanced-experience-implementer-01.implementation.md)  | [Handoff](./handoffs/S03-advanced-experience.md)  |
+| S04   | 无 Office 交付         | [Spec](./stages/S04-office-free-delivery.spec.md) | [Tasks](./archive/tasks/S04-office-free-delivery.tasks.md) | [Prompt](./archive/prompts/S04-office-free-delivery-implementer-01.implementation.md) | [Handoff](./handoffs/S04-office-free-delivery.md) |
 
 计划交付顺序（2026-10-02 修订）：S01 → S04（无 Office 交付，纯客户端产物层）→ S03（品牌与体验）→ S02（跨端对齐）。
 

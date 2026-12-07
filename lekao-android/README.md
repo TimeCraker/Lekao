@@ -129,7 +129,7 @@ lekao-android/
 
 ## 🎯 功能完成度（V1.0.0 · 27 项）
 
-按 [`docs/stages/d1-lekao-android.md`](../docs/stages/d1-lekao-android.md) V1.0.0 spec 全部完成：
+按 [`docs/archive/legacy/stages/d1-lekao-android.md`](../docs/archive/legacy/stages/d1-lekao-android.md) V1.0.0 spec 全部完成：
 
 ### 基础 10 项（F01-F10 · 对齐 Web）
 
@@ -284,7 +284,7 @@ lekao-android/
 | [`docs/architecture.md`](docs/architecture.md) | MVVM / Repository / 模块边界 / SSE 重连 / ProGuard 策略 / 性能 |
 | [`docs/api-integration.md`](docs/api-integration.md) | BASE_URL / Cookie 鉴权 / SSE 流式 / 错误码 / 重试 / 限流 |
 | [`docs/user-guide.md`](docs/user-guide.md) | 功能介绍 / 常见操作 / FAQ / 截图位 |
-| [`../docs/stages/d1-lekao-android.md`](../docs/stages/d1-lekao-android.md) | V1.0.0 完整版 spec（主文档）|
+| [`../docs/archive/legacy/stages/d1-lekao-android.md`](../docs/archive/legacy/stages/d1-lekao-android.md) | V1.0.0 完整版 spec（主文档）|
 
 ---
 

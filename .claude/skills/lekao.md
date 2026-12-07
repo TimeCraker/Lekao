@@ -41,7 +41,7 @@ description: "维护 LeKao AI 教学编辑台。用于项目上下文、规格�
 1. 当前用户指令与已批准范围。
 2. 当前代码、`package.json`、`prisma/schema.prisma` 和实际运行配置。
 3. `docs/ai-delivery/` 中当前 Stage 的 Spec、Tasks、Prompt、Handoff 与验收矩阵。
-4. `README.md`、`docs/BRD.md`、`docs/PRD.md`、`docs/ARCHITECTURE.md` 作为背景资料；与现行代码或 `docs/ai-delivery/` 冲突时不优先。
+4. `README.md`、`docs/archive/legacy/`（历史 `BRD.md` / `PRD.md` / `ARCHITECTURE.md`）作为背景资料；与现行代码或 `docs/ai-delivery/` 冲突时不优先。
 5. Git 历史负责版本演化；本文件不保存提交清单、轮次记录、旧 Lighthouse 分数或服务状态快照。
 
 发布版本只读取 `package.json`，`CHANGELOG.md` 最新条目须与其保持一致（历史上漂移过，勿重演）。

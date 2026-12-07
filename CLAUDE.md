@@ -1,5 +1,7 @@
 # CLAUDE.md
 
+> 本文件面向 Claude Code；跨工具通用协作规范见 [AGENTS.md](AGENTS.md)，文档总览见 [docs/README.md](docs/README.md)。
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## 项目定位
@@ -85,8 +87,8 @@ vision 输出做 **prompt-injection 清洗**：`subject` 必须 in 9 学科 allo
 
 ## 硬约束 / 易错点
 
-- **真相源优先级**（避免把历史快照当现状）：当前用户指令 > 代码 / `package.json` / `schema.prisma` > `docs/ai-delivery/` 当前 Stage 包 > `README` / `docs/*` 背景 > Git 历史。版本号以 `package.json` 为准；发版时 CHANGELOG 与 package.json 必须同步更新（历史上漂移过 2.3.0 vs 2.5.0，勿重演）。
-- **规格驱动**：正式业务功能开发前读 `docs/ai-delivery/README.md` + 当前 Stage 的 Spec/Tasks/Prompt/Handoff；Prompt 或 Handoff 为 `BLOCKED` 不得实施。一次只做一个原子 Task。
+- **真相源优先级**（避免把历史快照当现状）：当前用户指令 > 代码 / `package.json` / `schema.prisma` > `docs/ai-delivery/` 当前 Stage 包 > `README` / `docs/archive/` 历史背景 > Git 历史。版本号以 `package.json` 为准；发版时 CHANGELOG 与 package.json 必须同步更新（历史上漂移过 2.3.0 vs 2.5.0，勿重演）。
+- **规格驱动**：正式业务功能开发前读 `docs/README.md`、`docs/ai-delivery/README.md` + 当前 Stage 的 Spec/Handoff（`docs/archive/` 与 `docs/ai-delivery/archive/` 为历史归档，默认无需读取）；Prompt 或 Handoff 为 `BLOCKED` 不得实施。一次只做一个原子 Task。
 - **AI key / 验证码 / 教学原文不进日志、提交、Skill**。诊断日志走 `console.error`（`next.config.ts` 的 `removeConsole` 生产保留 `error`，其余 `console.*` 被剥离）。
 - **新图片部署后强制换文件名**让 Next.js Image Optimizer + 浏览器缓存键失效，否则显示旧图。
 - 本仓库内 commit 用 Conventional Commits + 中英对照（见 git log 风格）。

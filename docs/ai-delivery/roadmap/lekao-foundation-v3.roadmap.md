@@ -63,11 +63,11 @@ flowchart LR
 
 ## 交付包索引
 
-| Stage | Spec                                         | Tasks                                        | Prompt                                                                 | Handoff                                   |
-| ----- | -------------------------------------------- | -------------------------------------------- | ---------------------------------------------------------------------- | ----------------------------------------- |
-| S01   | `../stages/S01-product-integrity.spec.md`    | `../tasks/S01-product-integrity.tasks.md`    | `../prompts/S01-product-integrity-implementer-01.implementation.md`    | `../handoffs/S01-product-integrity.md`    |
-| S02   | `../stages/S02-platform-foundation.spec.md`  | `../tasks/S02-platform-foundation.tasks.md`  | `../prompts/S02-platform-foundation-implementer-01.implementation.md`  | `../handoffs/S02-platform-foundation.md`  |
-| S03   | `../stages/S03-advanced-experience.spec.md`  | `../tasks/S03-advanced-experience.tasks.md`  | `../prompts/S03-advanced-experience-implementer-01.implementation.md`  | `../handoffs/S03-advanced-experience.md`  |
-| S04   | `../stages/S04-office-free-delivery.spec.md` | `../tasks/S04-office-free-delivery.tasks.md` | `../prompts/S04-office-free-delivery-implementer-01.implementation.md` | `../handoffs/S04-office-free-delivery.md` |
+| Stage | Spec                                         | Tasks                                                | Prompt                                                                         | Handoff                                   |
+| ----- | -------------------------------------------- | ---------------------------------------------------- | ------------------------------------------------------------------------------ | ----------------------------------------- |
+| S01   | `../stages/S01-product-integrity.spec.md`    | `../archive/tasks/S01-product-integrity.tasks.md`    | `../archive/prompts/S01-product-integrity-implementer-01.implementation.md`    | `../handoffs/S01-product-integrity.md`    |
+| S02   | `../stages/S02-platform-foundation.spec.md`  | `../archive/tasks/S02-platform-foundation.tasks.md`  | `../archive/prompts/S02-platform-foundation-implementer-01.implementation.md`  | `../handoffs/S02-platform-foundation.md`  |
+| S03   | `../stages/S03-advanced-experience.spec.md`  | `../archive/tasks/S03-advanced-experience.tasks.md`  | `../archive/prompts/S03-advanced-experience-implementer-01.implementation.md`  | `../handoffs/S03-advanced-experience.md`  |
+| S04   | `../stages/S04-office-free-delivery.spec.md` | `../archive/tasks/S04-office-free-delivery.tasks.md` | `../archive/prompts/S04-office-free-delivery-implementer-01.implementation.md` | `../handoffs/S04-office-free-delivery.md` |
 
 规划包已于 2026-10-02 形成独立 docs-only planning commit（含 S04 阶段包），全部规格重绑 `4a5780e92215fbe01db87b5e1827465135253efa`：S01 Handoff 为 `READY`，S02/S03/S04 因上游未 SEALED、脚本入口未建立或评审 owner 未登记而保持 `BLOCKED`。

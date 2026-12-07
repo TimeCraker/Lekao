@@ -28,7 +28,7 @@ observed_handoff_revision: 1
 - implementation_base_sha: ce585ed
 - implementation_head_sha: T-401 0b2fd62 · T-402 1046c07+a507df3 · T-403 2740c1b · T-404 0311ebf · T-405 45ed7a4 · T-406 e38e395
 - source_dirty_manifest: none（dispatch 时重跑 git status --short 复核）
-- evidence_manifest: docs/ai-delivery/tasks/S04-office-free-delivery.tasks.md（逐任务 Evidence）+ Spec §11 验收汇总
+- evidence_manifest: docs/ai-delivery/archive/tasks/S04-office-free-delivery.tasks.md（逐任务 Evidence）+ Spec §11 验收汇总
 - dispatch_manifest: N/A
 - session_independence: N/A
 - worktree: N/A
@@ -42,4 +42,4 @@ observed_handoff_revision: 1
 - stop_condition: 不得新增服务端存储、分享链接或文件级 PDF 引擎
 - last_transition: 2026-10-03 BLOCKED(IMPLEMENTATION_COMPLETE_HUMAN_ACCEPTANCE_PENDING) -> SEALED：
   owner 会话内验收（依据 Spec §11 自动化证据 + 隔离库 E2E 10/10 d5d7642）
-- artifacts: `../prompts/S04-office-free-delivery-implementer-01.implementation.md`
+- artifacts: `../archive/prompts/S04-office-free-delivery-implementer-01.implementation.md`

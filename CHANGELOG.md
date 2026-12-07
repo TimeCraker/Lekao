@@ -1,4 +1,4 @@
-﻿# LeKao · 更新日志
+# LeKao · 更新日志
 
 > 所有重要变更记录在此。版本号遵循 [Semantic Versioning](https://semver.org/)。
 
@@ -49,7 +49,7 @@
 
 - **`GET /api/lekao/history`**（session userId 隔离、分页）：查 `lekao_class_summaries` / `lekao_class_feedbacks` 落盘文本（纯文字，不含图片）
 - **history 页云端 + 本地合并展示**：云端条目带「永久保存」徽章，换设备/清缓存不再丢历史；零新表零 migration
-- Stage Spec：`docs/stages/cloud-history-readonly.md`
+- Stage Spec：`docs/archive/legacy/stages/cloud-history-readonly.md`
 
 ### ✨ 新增 · 周末反馈表接入自定义模板（commit 0d235d0）
 
@@ -225,7 +225,7 @@ aaa8baf  feat(sidebar): 侧边栏信息架构重构
 
 ## [Android V1.0.0] - 2026-06-27 · Android 客户端首发
 
-> 🆕 **新平台首发**：Lekao Web 推出 Android 原生 APP，**27 项功能一口气全做完**，**不上架应用商店**，通过群发 APK 安装。完整 spec 见 [`docs/stages/d1-lekao-android.md`](docs/stages/d1-lekao-android.md)，快速开始见 [`lekao-android/README.md`](lekao-android/README.md)。
+> 🆕 **新平台首发**：Lekao Web 推出 Android 原生 APP，**27 项功能一口气全做完**，**不上架应用商店**，通过群发 APK 安装。完整 spec 见 [`docs/archive/legacy/stages/d1-lekao-android.md`](docs/archive/legacy/stages/d1-lekao-android.md)，快速开始见 [`lekao-android/README.md`](lekao-android/README.md)。
 
 ### ✨ 客户端架构
 

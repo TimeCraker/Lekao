@@ -162,13 +162,13 @@ pwsh scripts/deploy-production.ps1
        PostgreSQL localhost:5432/lekao
 ```
 
-详见 [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md)
+详见 [docs/archive/legacy/ARCHITECTURE.md](./docs/archive/legacy/ARCHITECTURE.md) 与 [docs/README.md](./docs/README.md)
 
 ---
 
 ## 🔒 核心安全设计
 
-详见 [PRD §3.4.1 + §9 P0](./docs/PRD.md)：
+详见 [历史 PRD §3.4.1 + §9 P0](./docs/archive/legacy/PRD.md) 与 [docs/ai-delivery/prd/lekao-foundation-v3.prd.md](./docs/ai-delivery/prd/lekao-foundation-v3.prd.md)：
 
 1. **共享 users 表只读**：Lekao 永远不修改 ResumeAIX 共享的 users 表结构（**禁 `prisma db push --force`**）
 2. **Prisma 连接池**：`.env` DATABASE_URL 必须带 `?connection_limit=4&pool_timeout=20`

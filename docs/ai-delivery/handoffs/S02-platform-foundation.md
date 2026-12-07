@@ -42,4 +42,4 @@ observed_handoff_revision: 3
 - blocker_owner: N/A
 - stop_condition: 如未来需要 APP，先恢复本记录为 READY 并重立规格
 - last_transition: 2026-10-03 BLOCKED -> CANCELLED(OWNER_DECISION_WEB_ONLY_NO_APP)：owner 决策移动端只用网页
-- artifacts: `../prompts/S02-platform-foundation-implementer-01.implementation.md`
+- artifacts: `../archive/prompts/S02-platform-foundation-implementer-01.implementation.md`

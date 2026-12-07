@@ -43,4 +43,4 @@ observed_handoff_revision: 3
 - stop_condition: review owner 撤销授权或发现上游回归时暂停实施
 - last_transition: 2026-10-03 READY -> SEALED：T-301..T-307 全部完成（328 单测/336 末期 · e2e 10/10 · lint/tc 0 · build 0），
   owner 线上评审通过（4/5×4 维度，「UI 降级」反馈已恢复动效层闭环），生产部署 eceee5c7
-- artifacts: `../prompts/S03-advanced-experience-implementer-01.implementation.md`
+- artifacts: `../archive/prompts/S03-advanced-experience-implementer-01.implementation.md`
